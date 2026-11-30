@@ -54,7 +54,9 @@ Activities with validation issues are labelled in a list:
     :align: center
     :alt: Feedback displayed on validation errors before publication.
 
-If your activity has errors, click on 'Open in new tab' next to the warning symbol to view it. On the activity detail page, expanding the text box in the top right will display information about the validation errors: 
+If your activity has errors, click on 'Open in new tab' next to the warning symbol to view it. The activity detail page will open in a new tab.
+
+On the activity detail page, expanding the text box in the top right will display information about the validation errors: 
 
 .. figure:: images/publish-error-detail.png
     :width: 100 %
