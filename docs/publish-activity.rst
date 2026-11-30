@@ -54,16 +54,21 @@ Activities with validation issues are labelled in a list:
     :align: center
     :alt: Feedback displayed on validation errors before publication.
 
-Click on 'Open in new tab' to view your activity. On the activity detail page, expanding the text box in the top right will display information on the validation errors: 
+If your activity has errors, click on 'Open in new tab' next to the warning symbol to view it. The activity detail page will open in a new tab.
+
+On the activity detail page, expanding the text box in the top right will display information about the validation errors: 
 
 .. figure:: images/publish-error-detail.png
     :width: 100 %
     :align: center
     :alt: Display of more detail on the validation error(s).
 
-You can often click on each error to be taken to the relevant data entry form in IATI Publisher where a correction is needed.
+You can often click on individual errors to be taken to the relevant data entry form in IATI Publisher where a correction is needed.
 
-There are different levels of severity for validation errors. Importantly, you will not be able to publish any activity that has critical errors. Critical errors usually prevent your activity from being publicly visible in IATI’s tools, so it is important to correct these before publication.
+Validation issues are grouped by severity. You can't publish an activity until all critical issues and errors are fixed.
+
+- Critical issues are the most serious. They can stop your activity from appearing in IATI's tools at all.
+- Errors usually mean data is missing or invalid. This makes your data harder for others to trust and use.
 
 If you return to the publication process after having made changes to one of your activities, you will be prompted to revalidate (i.e. recheck) your data before continuing:
 
@@ -87,6 +92,13 @@ Unpublishing activity data
 --------------------------
 Once published, IATI activities should remain public even after they have finished. You can update and republish your activity data as often as needed, for example to update budgets or end dates.
 
-In some cases, however, activity data needs to be removed from public view. To do this, you can 'unpublish' your activity in IATI Publisher.
+In some cases, however, activity data needs to be removed from public view. To do this, you can 'unpublish' your activity in IATI Publisher:
 
-To delete an activity from the IATI Publisher interface, select its checkbox in the activity list then click on the trash can icon next to 'Add Activity'. Deleting permanently removes the activity from IATI Publisher. You will be asked to unpublish the activity first, if applicable.
+.. figure:: images/unpublish-activity.png
+    :width: 90 %
+    :align: center
+    :alt: Click the 'unpublish' button next to an activity on the Activity Data page to unpublish it.
+
+To delete an activity from the IATI Publisher interface completely, select its checkbox in the activity list then click on the trash can icon next to 'Add Activity'.
+
+Deleting permanently removes the activity from IATI Publisher. You will be asked to unpublish the activity first, if applicable.
